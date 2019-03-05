@@ -1,6 +1,7 @@
 ## Home
 
 This is a place to gather and discuss development ideas for the Skycoin ecosystem. 
+
 If an @Person is referred to it's a Telegram handle.
 
 ### Initial Ideas
